@@ -1,0 +1,309 @@
+@media (max-width: 576px) {
+  header {
+    padding: 30px;
+  }
+
+  header ul li {
+    display: none;
+  }
+
+  header button {
+    display: none;
+  }
+
+
+
+.bar-menu{
+text-align: end;
+position: relative;
+top: 0px;
+left: 80px;
+display: block;
+width: 200px;
+height: 120px;
+border: 1px solid black;
+border-radius: 10px;
+}
+
+ .bar-menu:hover li{
+font-weight: 200;
+ }
+
+  .yangi {
+    background-color: #f2ceda;
+    display: block;
+    justify-content: space-between;
+    width: 100%;
+    padding: 50px;
+  }
+  .yangi .left {
+    width: 100%;
+    padding: 0px 30px;
+    /* margin-top: 100px; */
+  }
+
+  .yangi .left .title {
+    font-size: 30px;
+  }
+
+  .yangi .left .text {
+    display: none;
+  }
+
+  .yangi .right .img img {
+    width: 400px;
+    height: 400px;
+    position: relative;
+    /* right: 100px; */
+    top: 80px;
+  }
+
+  .yangi .left button {
+    position: relative;
+  }
+
+  /* servis */
+
+  .servis {
+    padding: 30px 0px;
+    height: 380px;
+  }
+
+  .servis .card {
+    width: 500px;
+    height: 300px;
+    display: block;
+    padding: 30px 0px;
+    margin: 10px;
+  }
+
+  .servis .card .top_text .title {
+    font-size: 16px;
+    padding: 50px;
+  }
+
+  .marojni .left .title {
+    position: relative;
+    right: 100px;
+    top: 50px;
+  }
+
+  .marojni .left button {
+    width: 300px;
+    position: relative;
+    right: 80px;
+    top: 80px;
+  }
+
+  .marojni .right img {
+    position: relative;
+    top: 60px;
+    right: 20px;
+    width: 300px;
+    height: 300px;
+  }
+
+  .product {
+    padding: 0px;
+  }
+
+  .product .title {
+    font-size: 35px;
+  }
+  .product ul {
+    font-size: 10px;
+    padding: 20px;
+  }
+
+  .product .top {
+    padding: 0px;
+  }
+
+  .product .top .left {
+    width: 100%;
+    padding: 0px;
+  }
+
+  .product .top .right {
+    width: 100%;
+    padding: 30px;
+    position: relative;
+    right: 30px;
+  }
+
+  .product .top .left .img img {
+    width: 280px;
+    height: 280px;
+    position: relative;
+    left: 200px;
+    top: 50px;
+  }
+
+  .product .top .right button {
+    position: relative;
+    top: -60px;
+    left: -250px;
+    width: 200px;
+  }
+
+  .product .chocolate {
+    margin-top: 0px;
+  }
+
+  .product .chocolate .left {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .product .chocolate .right {
+  }
+
+  .product .chocolate .right .img img {
+    width: 270px;
+    height: 270px;
+    position: relative;
+    right: 120px;
+    top: 40px;
+  }
+
+  .product .chocolate .left button {
+    position: relative;
+    top: -50px;
+    left: 250px;
+    width: 200px;
+  }
+
+  .product .swwet {
+    padding: 0px;
+  }
+
+  .product .sweet .left {
+    width: 100%;
+    padding: 0px;
+  }
+
+  .product .sweet .right {
+    width: 100%;
+    padding: 40px;
+    position: relative;
+    right: 30px;
+  }
+
+  .product .sweet .left .img img {
+    width: 280px;
+    height: 280px;
+    position: relative;
+    left: 0px;
+    top: 70px;
+  }
+
+  .product .sweet .right button {
+    position: relative;
+    top: -50px;
+    left: -250px;
+    width: 200px;
+  }
+
+  .product .adel {
+    padding: 0px;
+  }
+
+  .product .adel .left {
+    padding: 30px;
+    width: 100%;
+  }
+
+  .product .adel .right {
+    width: 50%;
+  }
+
+  .product .adel .right .img img {
+    position: relative;
+    top: 50px;
+    right: 130px;
+    width: 230px;
+    height: 230px;
+  }
+
+  .simple {
+    padding: 0px;
+  }
+
+  .simple .left .img img {
+    position: relative;
+    top: 80px;
+    width: 200px;
+    height: 400px;
+  }
+
+  .simple .right {
+    padding: 20px;
+    position: relative;
+    left: 10px;
+  }
+
+  .simple .right .play {
+    position: relative;
+    right: 180px;
+    top: 30px;
+  }
+
+  .simple .right .title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 30px;
+  }
+
+  .simple .right .play .google {
+    position: relative;
+  }
+
+  .question {
+    padding: 40px;
+  }
+
+  .question form input {
+    width: 300px;
+    height: 70px;
+    outline: none;
+    border: 2px solid black;
+    padding: 20px;
+    font-weight: 900;
+    border-radius: 5px;
+  }
+
+  footer {
+    height: 230px;
+    padding: 10px;
+  }
+
+  footer .logo .img img {
+    width: 40px;
+    height: 40px;
+  }
+
+  footer .left .text {
+    font-size: 10 px;
+  }
+
+  .bettwin ul li {
+    display: none;
+  }
+
+  .bittwin2 ul li {
+    display: none;
+  }
+
+  footer .right form input {
+    position: relative;
+    right: 100px;
+    width: 220px;
+    height: 55px;
+    bottom: 40px;
+    background-color: white;
+  }
+
+  footer .right .title {
+    display: none;
+  }
+}

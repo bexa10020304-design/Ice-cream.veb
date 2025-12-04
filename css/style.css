@@ -1,0 +1,803 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* body {
+    height: 3000px;
+} */
+
+header {
+  display: flex;
+  padding: 30px 180px;
+  height: 100px;
+  background-color: #f2ceda;
+  justify-content: space-between;
+}
+
+
+
+.bar-menu{
+display: none;
+background-color: deeppink;
+width: 120px;
+height: 80px;
+color: white;
+}
+ .bar-menu :hover li{
+font-weight: 200;
+ }
+
+
+header .logo img {
+  position: relative;
+}
+
+header ul {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0px;
+}
+
+header li {
+  list-style: none;
+  margin-right: 30px;
+  font-weight: 700;
+  font-family: sans-serif;
+}
+
+header button {
+  margin-top: 15px;
+  background-color: deeppink;
+  width: 150px;
+  height: 45px;
+  border-radius: 10px;
+  top: 15px;
+  color: white;
+  border: none;
+  font-weight: 700;
+}
+
+header ul li:hover {
+  color: rgb(207, 5, 113);
+}
+
+/* section start */
+.yangi {
+  background-color: #f2ceda;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 50px 180px;
+}
+
+.yangi .left {
+  width: 50%;
+  margin-top: 100px;
+}
+
+.yangi .left .top_text {
+  font-size: 15px;
+  color: black;
+  letter-spacing: 1px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.yangi .left .title {
+  font-size: 40px;
+  font-weight: 900;
+  padding: 15px 0px;
+  font-family: sans-serif;
+}
+
+.yangi .left span {
+  color: deeppink;
+}
+
+.yangi .left .text {
+  font-size: 18px;
+  line-height: 27px;
+  color: black;
+  font-weight: 500;
+}
+
+.yangi .left button {
+  width: 150px;
+  height: 45px;
+  color: white;
+  border-radius: 10px;
+  border: none;
+  margin-top: 50px;
+  background-color: deeppink;
+}
+
+.yangi .right {
+  width: 50%;
+}
+
+.yangi .right .img img {
+}
+
+.servis {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 80px 180px;
+}
+
+.servis .card {
+  padding: 20px;
+  text-align: center;
+}
+
+.servis .card .title {
+  font-size: 20px;
+  margin: 15px 0px;
+}
+
+.servis .card .text {
+  font-size: 14px;
+}
+
+.marojni {
+  display: flex;
+  background-color: #f2ceda;
+  width: 100%;
+  height: 750px;
+  padding: 100px 180px;
+}
+
+.marojni .left {
+  width: 50%;
+}
+
+.marojni .left .title {
+  font-size: 40px;
+  font-weight: 900;
+  margin: 100px 0px;
+}
+
+.marojni .left button {
+  background-color: deeppink;
+  border-radius: 10px;
+  border: none;
+  width: 150px;
+  height: 45px;
+  color: white;
+}
+
+.marojni .right {
+  width: 50%;
+}
+
+.marojni .right img {
+}
+
+.product {
+  width: 100%;
+  padding: 20px 180px;
+  margin-top: 70px;
+}
+
+.product .title {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 900;
+}
+
+.product ul {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0px;
+  margin-top: 60px;
+}
+
+.product li {
+  list-style: none;
+  margin-right: 30px;
+  font-weight: 500;
+  font-family: sans-serif;
+}
+
+.product li:hover {
+  text-decoration: underline 3px deeppink;
+  font-weight: 900;
+}
+
+.product .top {
+  width: 100%;
+  justify-content: space-between;
+  display: flex;
+}
+
+.product .top .left {
+  width: 50%;
+  padding: 0px 130px;
+  position: relative;
+  right: 200px;
+}
+
+.product .left .img img{
+
+}
+
+.product .top .right {
+  width: 50%;
+  margin-top: 70px;
+  padding: 0px 115px;
+}
+
+.product .top .right .title_1 {
+  font-weight: 700;
+  font-size: 26px;
+  position: relative;
+  bottom: 20px;
+}
+
+.product .top .right .text {
+  line-height: 24px;
+}
+
+.product .top .right .price {
+  display: flex;
+}
+
+.product .top .right .price_1 {
+  margin-top: 30px;
+  font-weight: 900;
+  font-size: 26px;
+}
+
+.product .top .right .price del {
+  position: relative;
+  left: 10px;
+  top: 35px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.product .top .right button {
+  background-color: deeppink;
+  border-radius: 10px;
+  border: none;
+  width: 150px;
+  height: 45px;
+  color: white;
+  position: relative;
+  top: 15px;
+}
+
+.product .chocolate {
+  width: 100%;
+  justify-content: space-between;
+  display: flex;
+  margin-top: 30px;
+}
+
+.product .chocolate .left {
+  width: 50%;
+  padding: 0px 130px;
+  text-align: end;
+}
+
+.product .chocolate .right {
+  width: 50%;
+  margin-top: 70px;
+  padding: 0px 115px;
+}
+
+.product .chocolate .right .img {
+  position: relative;
+  bottom: 110px;
+}
+
+.product .chocolate .right .img img{
+
+}
+
+.product .chocolate .left .title_1 {
+  font-weight: 700;
+  font-size: 26px;
+  position: relative;
+  bottom: 20px;
+}
+
+.product .chocolate .left .text {
+  line-height: 24px;
+}
+
+.product .chocolate .left .price {
+  display: flex;
+  float: right;
+}
+
+.product .chocolate .left .price_1 {
+  margin-top: 30px;
+  font-weight: 900;
+  font-size: 26px;
+}
+
+.product .chocolate .left .price del {
+  position: relative;
+  left: 10px;
+  top: 35px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.product .chocolate .left button {
+  background-color: deeppink;
+  border-radius: 10px;
+  border: none;
+  width: 150px;
+  height: 45px;
+  color: white;
+  position: relative;
+}
+
+.product {
+  padding: 0px 200px;
+}
+
+.product ul {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0px;
+}
+
+.product li {
+  list-style: none;
+  margin-right: 30px;
+  font-weight: 500;
+  font-family: sans-serif;
+}
+
+.product li:hover {
+  text-decoration: underline 3px deeppink;
+  font-weight: 900;
+}
+
+.product .top {
+  width: 100%;
+  justify-content: space-between;
+  display: flex;
+}
+
+.product .top .left {
+  width: 50%;
+  padding: 0px 130px;
+}
+
+.product .top .right {
+  width: 50%;
+  margin-top: 70px;
+  padding: 0px 115px;
+}
+
+.product .top .right .title_1 {
+  font-weight: 700;
+  font-size: 26px;
+  position: relative;
+  bottom: 20px;
+}
+
+.product .top .right .text {
+  line-height: 24px;
+}
+
+.product .top .right .price {
+  display: flex;
+}
+
+.product .top .right .price_1 {
+  margin-top: 30px;
+  font-weight: 900;
+  font-size: 26px;
+}
+
+.product .top .right .price del {
+  position: relative;
+  left: 10px;
+  top: 35px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.product .top .right button {
+  background-color: deeppink;
+  border-radius: 10px;
+  border: none;
+  width: 150px;
+  height: 45px;
+  color: white;
+  position: relative;
+  top: 15px;
+}
+
+.product .chocolate {
+  width: 100%;
+  justify-content: space-between;
+  display: flex;
+  margin-top: 30px;
+}
+
+.product .chocolate .left {
+  width: 50%;
+  padding: 0px 130px;
+  text-align: end;
+}
+
+.product .chocolate .right {
+  width: 50%;
+  margin-top: 70px;
+  padding: 0px 100px;
+}
+
+.product .chocolate .right .img {
+  position: relative;
+  bottom: 110px;
+}
+
+.product .chocolate .left .title_1 {
+  font-weight: 700;
+  font-size: 26px;
+  position: relative;
+  bottom: 20px;
+}
+
+.product .chocolate .left .text {
+  line-height: 24px;
+}
+
+.product .chocolate .left .price {
+  display: flex;
+  float: right;
+}
+
+.product .chocolate .left .price_1 {
+  margin-top: 30px;
+  font-weight: 900;
+  font-size: 26px;
+}
+
+.product .chocolate .left .price del {
+  position: relative;
+  left: 10px;
+  top: 35px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.product .chocolate .left button {
+  background-color: deeppink;
+  border-radius: 10px;
+  border: none;
+  width: 150px;
+  height: 45px;
+  color: white;
+  position: relative;
+  left: 20px;
+  top: 15px;
+}
+
+.product .sweet {
+  width: 100%;
+  justify-content: space-between;
+  display: flex;
+}
+
+.product .sweet .left {
+  width: 50%;
+  padding: 0px 120px;
+}
+
+.product .sweet .right {
+  width: 50%;
+  margin-top: 70px;
+  padding: 0px 115px;
+}
+
+.product .sweet .left .img img{
+  position: relative;
+  bottom: 40px;
+  position: relative;
+  right: 140px;
+}
+
+.product .sweet .right .title_1 {
+  font-weight: 700;
+  font-size: 26px;
+  position: relative;
+  bottom: 20px;
+}
+
+.product .sweet .right .text {
+  line-height: 24px;
+}
+
+.product .sweet .right .price {
+  display: flex;
+}
+
+.product .sweet .right .price_1 {
+  margin-top: 30px;
+  font-weight: 900;
+  font-size: 26px;
+}
+
+.product .sweet .right .price del {
+  position: relative;
+  left: 10px;
+  top: 35px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.product .sweet .right button {
+  background-color: deeppink;
+  border-radius: 10px;
+  border: none;
+  width: 150px;
+  height: 45px;
+  color: white;
+  position: relative;
+  top: 15px;
+}
+
+.product .adel {
+  width: 100%;
+  justify-content: space-between;
+  display: flex;
+}
+.product .adel .left {
+  width: 50%;
+  padding: 0px 80px;
+  margin-top: 100px;
+}
+.product .adel .right {
+  width: 50%;
+  color: white;
+  position: relative;
+  top: 15px;
+  margin-top: 130px;
+  padding: 0px 115px;
+}
+
+.product .adel .title_1 {
+  position: relative;
+  bottom: 60px;
+  left: 80px;
+  font-size: 24px;
+}
+.product .adel .text {
+  position: relative;
+  bottom: 55px;
+  left: 80px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.product .adel .img_1 {
+  position: relative;
+  top: 15px;
+  right: 20px;
+}
+.product .adel .img_2 {
+  position: relative;
+  bottom: 20px;
+  left: 230px;
+}
+.product .adel .text_1 {
+  line-height: 24px;
+}
+.product .adel .right .img img {
+  position: relative;
+  bottom: 130px;
+}
+
+.simple {
+  width: 100%;
+  height: 600px;
+  display: flex;
+  padding: 20px 180px;
+  justify-content: space-between;
+  background-color: #f8edf0;
+}
+.simple .left {
+  width: 40%;
+}
+.simple .left .img img {
+  border-radius: 30px;
+}
+
+.simple .right {
+  width: 60%;
+}
+
+.simple .right .box {
+  display: flex;
+}
+.simple .right .title {
+  font-size: 40px;
+  font-weight: 500;
+}
+.simple .right .text {
+  font-size: 18px;
+  padding: 20px 0px;
+}
+.simple .right .box {
+  display: flex;
+  padding: 10px 0px;
+}
+.simple .right .box .img {
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  border-radius: 3px;
+}
+
+.simple .right .box .img img {
+  width: 40%;
+  position: relative;
+  left: 12px;
+  top: 8px;
+}
+.simple .right .box h3 {
+  font-size: 20px;
+  position: relative;
+  left: 10px;
+  top: 8px;
+}
+.simple .right .play {
+  display: flex;
+}
+.simple .right .play .google {
+  position: relative;
+  top: 5px;
+}
+
+.question {
+  width: 100%;
+  height: 400px;
+  padding: 100px 180px;
+  text-align: center;
+}
+.question .title {
+  font-size: 40px;
+  font-weight: 900;
+}
+.question form {
+  margin-top: 70px;
+}
+.question form input {
+  width: 500px;
+  height: 70px;
+  outline: none;
+  border: none;
+  padding: 20px;
+  font-weight: 900;
+}
+
+.question form input:focus {
+  border: 2px solid deeppink;
+}
+.question form button {
+  width: 100px;
+  height: 70px;
+  background-color: deeppink;
+  color: white;
+  border-radius: 5px;
+  border: none;
+}
+
+footer {
+  width: 100%;
+  height: 400px;
+  background-color: black;
+  color: white;
+  justify-content: space-between;
+  padding: 50px 180px;
+}
+
+footer .logo .img img{
+
+}
+
+footer .left.text {
+  line-height: 10px;
+}
+footer .left .icon h3 {
+  margin-top: 20px;
+}
+footer .left .icon .img img{
+  margin-top: 10px;
+}
+footer .left .icon h3 {
+  font-size: 14px;
+}
+footer .left {
+  width: 20%;
+}
+
+.bettwin {
+  width: 20%;
+}
+.bettwin ul {
+  margin-top: 70px;
+  line-height: 27px;
+}
+
+.bettwin ul li {
+  list-style-type: none;
+}
+.big {
+  display: flex;
+}
+
+.bittwin2 {
+  width: 20%;
+}
+
+.bittwin2 ul {
+  margin-top: 80px;
+  line-height: 27px;
+}
+.bittwin2 ul li {
+  list-style-type: none;
+}
+.bittwin2 ul li:hover {
+  font-size: 20px;
+  text-decoration: underline deeppink;
+  font-weight: 800;
+}
+.bettwin ul li:hover {
+  font-size: 20px;
+  text-decoration: underline deeppink;
+  font-weight: 800;
+}
+footer .right {
+  width: 40%;
+}
+footer .right form {
+  margin-top: 70px;
+  position: relative;
+  left: 30px;
+}
+footer .right form input {
+  width: 270px;
+  height: 55px;
+  outline: none;
+  border: none;
+  padding: 20px;
+  font-weight: 900;
+  background-color: black;
+  border-radius: 5px;
+}
+
+footer .right form input:focus {
+  border: 2px solid deeppink;
+}
+.right button {
+  width: 80px;
+  height: 55px;
+  background-color: deeppink;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  position: relative;
+  left: 270px;
+  bottom: 55px;
+}
+footer .right .title {
+  position: relative;
+  top: 60px;
+  font-size: 14px;
+  left: 35px;
+}
+
+footer .right .img img{
+  position: relative;
+  bottom: 35px;
+  left: 40px;
+}
